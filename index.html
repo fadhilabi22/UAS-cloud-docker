@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orens Bahari - Restoran Seafood & Nusantara</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container navbar-container">
+            <img src="img/logokiriatas3.png" class="logoo">
+            <p class="logo">ORENS <span class="logo-subtitle">BAHARI</span></p>
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="#">Beranda</a></li>
+                    <li><a href="tentangKami.html">Tentang Kami</a></li>
+                    <li><a href="testimoni.html">Testimoni</a></li>
+                    <li><a href="hubungiKami.html">Hubungi Kami</a></li>
+                    <li><a href="history.html">Riwayat</a></li>
+                </ul>
+            </nav>
+            <div class="cart-wrapper">
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="swiper-container hero-slider">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="img/Swiper1.png" alt="Hidangan Orens Bahari 1"></div>
+                    <div class="swiper-slide"><img src="img/Swiper2.png" alt="Hidangan Orens Bahari 2"></div>
+                    <div class="swiper-slide"><img src="img/Swiper3.png" alt="Hidangan Orens Bahari 3"></div>
+                </div>
+                <div class="swiper-button-prev hero-nav"></div>
+                <div class="swiper-button-next hero-nav"></div>
+                <div class="swiper-pagination hero-pagination"></div>
+            </div>
+        </section>
+        <section id="featured" class="featured-section">
+            <div class="container featured-container">
+                <div class="featured-card food-card">
+                    <img src="img/RendangIstimewa.jpg" alt="Rendang Istimewa">
+                    <a href="food.html" class="btn-inside-card">Lauk</a>
+                </div>
+                <div class="featured-card drinks-card">
+                    <img src="img/Drink.jpg" alt="Minuman Segar">
+                    <a href="drink.html" class="btn-inside-card">Minuman</a>
+                </div>
+                <div class="featured-card food-card">
+                    <img src="img/Bundle.jpg" alt="Paket Bundle">
+                    <a href="bundle.html" class="btn-inside-card">Paketan</a>
+                </div>
+            </div>
+        </section>
+        <section id="tentang-kami" class="about-section">
+            <div class="container about-container">
+                <div class="about-content dark-panel">
+                    <h2>Tentang Kami</h2>
+                    <h3>Orens Bahari</h3>
+                    <p>Selamat datang di Orens Bahari, tempat di mana cita rasa laut segar bertemu dengan kehangatan tradisi kuliner Nusantara. Kami berdedikasi untuk menyajikan hidangan berkualitas tinggi dari bahan-bahan pilihan.</p>
+                </div>
+                <div class="about-logo light-panel" id="logo-trigger"></div>
+            </div>
+        </section>
+        <section id="why-us" class="why-us-section">
+            <div class="container">
+                <h2>Alasan Kenapa Harus Pilih<br>Orens Bahari</h2>
+                <div class="reasons-grid">
+                    <div class="reason-item">
+                        <div class="reason-icon-container"><img src="img/RasaOtentik.jpg" alt="Rasa Otentik"></div>
+                        <h4>Rasa Makanan yang Otentik</h4>
+                        <p>Dibuat dengan resep tradisional dan bahan segar pilihan.</p>
+                    </div>
+                    <div class="reason-item">
+                        <div class="reason-icon-container"><img src="img/HargaTerjangkau.jpg" alt="Harga Terjangkau"></div>
+                        <h4>Harga Seimbang dengan Kualitas</h4>
+                        <p>Menikmati hidangan lezat tanpa khawatir kantong bolong.</p>
+                    </div>
+                    <div class="reason-item">
+                        <div class="reason-icon-container"><img src="img/Pelayanan.jpg" alt="Pelayanan Cepat dan Ramah"></div>
+                        <h4>Pelayanan Cepat dan Ramah</h4>
+                        <p>Kami siap melayani Anda dengan sepenuh hati.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-main-content">
+            <div class="footer-column footer-brand">
+                <img src="img/HalalGRemove.jpg" alt="Logo Halal" class="halal-logo"> 
+                <h3>ORENS BAHARI</h3>
+                <p>Jl. Curug Sangerang<br>Curug Sangerang, Kode Pos 12345</p>
+                <p>Telp: (021) 000-1111</p>
+                <p>Email: info@orensbahari.com</p>
+            </div>
+            <div class="footer-column">
+                <h4>TENTANG KAMI</h4>
+                <ul>
+                    <li><a href="#">Cerita Kami</a></li>
+                    <li><a href="#">Tim Kami</a></li>
+                    <li><a href="#">Karir</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>LAYANAN PELANGGAN</h4>
+                <ul>
+                    <li><a href="#">Cara Pesan</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#kontak">Hubungi Kami</a></li>
+                    <li><a href="#">Kebijakan Privasi</a></li>
+                </ul>
+            </div>
+            <div class="footer-column footer-social">
+                <h4>IKUTI KAMI</h4>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year"></span> Orens Bahari. Semua Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <div id="logo-overlay" class="logo-overlay">
+        <span class="close-btn">&times;</span>
+        <img class="logo-overlay-content" src="img/OrensLogo.png" alt="Logo Orens Bahari Fullscreen">
+    </div>
+
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

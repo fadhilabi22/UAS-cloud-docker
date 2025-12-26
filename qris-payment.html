@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran QRIS - Orens Bahari</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="qris-page-container">
+        <div class="qris-payment-card">
+            <div class="qris-header">
+                <img src="img/qrislogo.png" alt="QRIS">
+            </div>
+            <h4>ORENS BAHARI</h4>
+            <p class="merchant-id">NMID: ID1234567890123</p>
+            <img src="img/qrid.jpg" alt="Scan QR Code" class="qris-code">
+            <div class="qris-amount">
+                <p>Total Pembayaran</p>
+                <h3 id="qris-total-amount">Memuat...</h3>
+            </div>
+            <div id="qris-timer" class="qris-timer">
+                Batas Waktu Pembayaran: <strong>15:00</strong>
+            </div>
+            <p class="qris-instruction">Scan QR di atas dengan aplikasi E-Wallet Anda (Dana, GoPay, OVO, dll). Halaman ini akan menutup secara otomatis.</p>
+        </div>
+    </div>
+
+    <script src="js/qris.js"></script>
+</body>
+</html>

@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Orens Bahari</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container navbar-container">
+            <img src="img/logokiriatas3.png" class="logoo">
+            <p class="logo">ORENS <span class="logo-subtitle">BAHARI</span></p>
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="tentangKami.html">Tentang Kami</a></li>
+                    <li><a href="testimoni.html">Testimoni</a></li>
+                    <li><a href="hubungiKami.html">Hubungi Kami</a></li>
+                </ul>
+            </nav>
+            <div class="cart-wrapper" id="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-counter">0</span>
+            </div>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <a href="index.html" class="back-button">
+                    <i class="fas fa-arrow-left"></i>
+                    Kembali ke Beranda
+                </a>
+                <div class="menu-navigation">
+                    <a href="food.html" class="menu-nav-item active">
+                        <i class="fas fa-utensils"></i>
+                        Makanan
+                    </a>
+                    <a href="drink.html" class="menu-nav-item">
+                        <i class="fas fa-glass-martini-alt"></i>
+                        Minuman
+                    </a>
+                    <a href="bundle.html" class="menu-nav-item">
+                        <i class="fas fa-box-open"></i>
+                        Paketan
+                    </a>
+                </div>
+                <h2 class="section-title">Lihat Semua Lauk Kami</h2>
+                <p class="section-subtitle">Lagi Pengen Makan Apa Hari Ini?</p>
+                <div class="menu-grid"> 
+                    <div class="menu-category-title">
+                        <h3><i class="fas fa-fish"></i> Hidangan Laut (Seafood)</h3>
+                    </div>
+
+                
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/bandeng.jpg" alt="Ikan Goreng"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Ikan Bandeng</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 8.000</span>
+                            </div>
+                            <p class="menu-item-description">Ikan Bandeng Goreng.</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/tongkol.jpg" alt="tongkol"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Ikan Tongkol</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 8.000</span>
+                            </div>
+                            <p class="menu-item-description">Ikan Tongkol.</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/Cumi.jpg" alt="Cumi Goreng Tepung"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Cumi</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 5.000</span>
+                            </div>
+                            <p class="menu-item-description">Cumi</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/lele.jpg" alt="lele"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Ikan Lele</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 9.000</span>
+                            </div>
+                            <p class="menu-item-description">Ikan Lele</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/kerang.jpg" alt="Ikan Gurame Asam Manis"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Kerang</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 4.000</span>
+                            </div>
+                            <p class="menu-item-description">Kerang</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+
+
+                    <div class="menu-category-title">
+                        <h3><i class="fas fa-drumstick-bite"></i> Hidangan Nusantara</h3>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/sosis remast.png" alt="sosis"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Sosis Saus Tiram</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 5.000</span>
+                            </div>
+                            <p class="menu-item-description">Sosis Saus Tiram</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/kikil remast.png" alt="Kikil"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Kikil</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 4.000</span>
+                            </div>
+                            <p class="menu-item-description">Kikil</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/perkedel remast.png" alt="perkedel"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Perkedel</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 2.000</span>
+                            </div>
+                            <p class="menu-item-description">Perkedel</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/tahu remast.png" alt="tahu"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Tahu</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 2.000</span>
+                            </div>
+                            <p class="menu-item-description">Tahu</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/tempe remst.png" alt="tempe"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Tempe</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 2.000</span>
+                            </div>
+                            <p class="menu-item-description">Tempe</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/oreg kering.jpg" alt="orek kering"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Tempe Orek Kering</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                            </div>
+                            <p class="menu-item-description">Tempe Orek Kering</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/oreg basah.jpg" alt="orek basah"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Tempe Orek Basah</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                            </div>
+                            <p class="menu-item-description">Tempe Orek Basah</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/telur dadar.png" alt="telur"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Telur Dadar</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 5.000</span>
+                            </div>
+                            <p class="menu-item-description">Telur Dadar</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/telor ceplok balado.jpg" alt="telur ceplok"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Telur Ceplok Balado</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 5.000</span>
+                            </div>
+                            <p class="menu-item-description">Telur Dadar</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/Telor Balado.jpg" alt="telur balado"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Telur Balado</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 5.000</span>
+                            </div>
+                            <p class="menu-item-description">Telur Dadar</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/kentang mustofa.jpg" alt="kentang mustofa"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Kentang Mustofa</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                            </div>
+                            <p class="menu-item-description">Kentang Mustofa</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/kentang balado.jpg" alt="kentang balado"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Kentang Balado</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                            </div>
+                            <p class="menu-item-description">Kentang Balado</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/ayam goreng.png" alt="ayam goreng"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Ayam Goreng</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 10.000</span>
+                            </div>
+                            <p class="menu-item-description">Ayam Goreng</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/ayam balado.png" alt="ayam balado"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Ayam Balado</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 10.000</span>
+                            </div>
+                            <p class="menu-item-description">Ayam Balado</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/ati ayam.jpg" alt="ati ayam"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Ati Ayam</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 8.000</span>
+                            </div>
+                            <p class="menu-item-description">Ati Ayam</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/otak otak.jpg" alt="Ikan Gurame Asam Manis"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Otak-Otak</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                            </div>
+                            <p class="menu-item-description">Otak-Otak</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/usus.jpg" alt="usus"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Usus</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 4.000</span>
+                            </div>
+                            <p class="menu-item-description">Usus</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-category-title">
+                        <h3><i class="fas fa-drumstick-bite"></i> Sayuran</h3>
+                    </div>
+
+                    <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/buncis remast.png" alt="buncis"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Buncis</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 4.000</span>
+                        </div>
+                        <p class="menu-item-description">Buncis</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/terong remast.png" alt="Sayur Terong"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Terong</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                        </div>
+                        <p class="menu-item-description">Terong</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/tauge remast.png" alt="Sayur Toge"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Tauge</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                        </div>
+                        <p class="menu-item-description">Tauge</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/kangkung remast.png" alt="Sayur Kangkung"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Kangkung</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                        </div>
+                        <p class="menu-item-description">Kangkung</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/jamur remast.png" alt="Sayur Jamur"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Jamur</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                        </div>
+                        <p class="menu-item-description">Jamur</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/remast caesim.png" alt="Sayur Caesim"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Caesim</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                        </div>
+                        <p class="menu-item-description">Caesim</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/sawi hijau remast.png" alt="Sayur Sawi Hijau"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Sawi Hijau</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                        </div>
+                        <p class="menu-item-description">Sawi Hijau Segar</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/sawi putih remast.png" alt="Sayur Sawi Putih"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Sawi Putih</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                        </div>
+                        <p class="menu-item-description">Sawi Putih Segar</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/labu siam remast.png" alt="Sayur Labu Siam"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Labu Siam</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                        </div>
+                        <p class="menu-item-description">Labu Siam</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/sayur kacang panjang.png" alt="Sayur Kacang Panjang"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Kacang Panjang</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                        </div>
+                        <p class="menu-item-description">Kacang panjang</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/capcay remast.png" alt="Sayur Capcay"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Capcay</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                        </div>
+                        <p class="menu-item-description">Capcay</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/sop remast.png" alt="Sayur Sop"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Sop</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                        </div>
+                        <p class="menu-item-description">Sop</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/daun singkong remast.png" alt="Sayur Daun Singkong"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Daun Singkong</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 3.000</span>
+                        </div>
+                        <p class="menu-item-description">Daun Singkong</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="img/sayur tahu remast.png" alt="Sayur Tahu"></div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">Sayur Tahu</h4>
+                            <div class="menu-item-line"></div><span class="menu-item-price">Rp 2.000</span>
+                        </div>
+                        <p class="menu-item-description">Sayur tahu</p>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+
+
+                    <div class="menu-category-title">
+                        <h3><i class="fas fa-drumstick-bite"></i> Camilan</h3>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/gorengan tempe.png" alt="Ikan Gurame Asam Manis"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Gorengan Tempe</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 1.000</span>
+                            </div>
+                            <p class="menu-item-description">Gorengan Tempe</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                      <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/bakwan.jpg" alt="bakwan"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Bakwan</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 1.000</span>
+                            </div>
+                            <p class="menu-item-description">Bakwan</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                      <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/lumpia.jpg" alt="Ikan Gurame Asam Manis"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Lumpia</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 2.000</span>
+                            </div>
+                            <p class="menu-item-description">Lumpia</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/nasi.jpg" alt="Ikan Gurame Asam Manis"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Nasi Putih</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 1.000</span>
+                            </div>
+                            <p class="menu-item-description">Nasi Putih</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                      <div class="menu-item">
+                        <div class="menu-item-image"><img src="img/kerupuk.png" alt="Ikan Gurame Asam Manis"></div>
+                        <div class="menu-item-details">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Kerupuk</h4>
+                                <div class="menu-item-line"></div><span class="menu-item-price">Rp 2.000</span>
+                            </div>
+                            <p class="menu-item-description">Kerupuk</p>
+                            <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h2 id="cart-title">Keranjang Belanja Anda</h2>
+                <button id="close-cart-modal" class="close-btn">&times;</button>
+            </div>
+            <div id="cart-dynamic-content">
+                <div id="cart-view">
+                    <div id="cart-items" class="cart-items"></div>
+                    <div class="cart-modal-footer">
+                        <div class="cart-total">
+                            <strong>Total:</strong>
+                            <span id="cart-total-price">Rp 0</span>
+                        </div>
+                        <div class="payment-options-modal">
+                            <h4>Pilih Metode Pembayaran:</h4>
+                            <label class="payment-option-label">
+                                <input type="radio" name="payment-method-modal" value="qris" checked>
+                                <div class="payment-option">
+                                    <img src="img/qrislogo.png" alt="QRIS Logo">
+                                    <span>QRIS</span>
+                                    <i class="fas fa-check-circle selected-icon"></i>
+                                </div>
+                            </label>
+                            <label class="payment-option-label">
+                                <input type="radio" name="payment-method-modal" value="cash">
+                                <div class="payment-option">
+                                    <i class="fas fa-money-bill-wave payment-icon"></i>
+                                    <span>Bayar di Kasir</span>
+                                    <i class="fas fa-check-circle selected-icon"></i>
+                                </div>
+                            </label>
+                        </div>
+                        <button id="confirm-payment-btn-modal" class="checkout-btn">Konfirmasi Pesanan</button>
+                    </div>
+                </div>
+                <div id="success-view-modal" class="success-view-modal" style="display: none;">
+                    <i class="fas fa-check-circle"></i>
+                    <h2 id="success-title-modal"></h2>
+                    <p id="success-message-modal"></p>
+                    <div id="order-number-container" class="order-number-display" style="display: none;">
+                        Nomor Antrian Anda:
+                        <span id="order-number-modal"></span>
+                    </div>
+                    <button id="back-to-menu-btn" class="btn-link-menu">Pesan Lagi</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-main-content">
+            <div class="footer-column footer-brand">
+                <img src="img/HalalGRemove.jpg" alt="Logo Halal" class="halal-logo"> 
+                <h3>ORENS BAHARI</h3>
+                <p>Jl. Curug Sangerang<br>Curug Sangerang, Kode Pos 12345</p>
+                <p>Telp: (021) 000-1111</p>
+                <p>Email: info@orensbahari.com</p>
+            </div>
+            <div class="footer-column">
+                <h4>TENTANG KAMI</h4>
+                <ul>
+                    <li><a href="#">Cerita Kami</a></li>
+                    <li><a href="#">Tim Kami</a></li>
+                    <li><a href="#">Karir</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>LAYANAN PELANGGAN</h4>
+                <ul>
+                    <li><a href="#">Cara Pesan</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#kontak">Hubungi Kami</a></li>
+                    <li><a href="#">Kebijakan Privasi</a></li>
+                </ul>
+            </div>
+            <div class="footer-column footer-social">
+                <h4>IKUTI KAMI</h4>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year"></span> Orens Bahari. Semua Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+    <script src="js/food.js"></script>
+</body>
+</html>
